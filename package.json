@@ -1,0 +1,22 @@
+{
+  "name": "boids-flocking",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Boids flocking — emergent murmurations from three local rules (separation, alignment, cohesion), interactive on an HTML canvas. TypeScript, no runtime deps.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.5"
+  },
+  "license": "MIT",
+  "allowScripts": {
+    "esbuild@0.21.5": true
+  }
+}

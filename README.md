@@ -70,3 +70,11 @@ src/main.ts       — canvas render loop, controls, pointer interaction
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 🌐 Demo: https://sen.ltd/portfolio/boids-flocking/
+- 📝 記事: https://qiita.com/sen-ltd/items/31b30a735ea572e3dda7
+- 📝 dev.to: https://dev.to/sendotltd/building-a-boids-flocking-simulation-in-typescript-a-murmuration-from-three-local-rules-with-a-3363
+<!-- /sen-publish:links -->
